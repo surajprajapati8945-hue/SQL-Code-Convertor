@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+python-dotenv
+openai
+pydantic
+azure-storage-blob
+python-multipart
+chardet
+nbformat
+sqlparse

@@ -1,0 +1,786 @@
+/*styles/Main.module.css*/
+
+.main {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  /* width: 100vw; */
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: #333;
+}
+
+
+/* 
+
+.header {
+  display: flex;
+  width: 100vw;
+  height: 30vh;
+  background-color: #1e293b;
+  border-bottom-left-radius:30px;
+  border-bottom-right-radius: 30px;
+  overflow-y: hidden;
+  padding-top: 0.5rem;
+  padding-right: 0.5rem;
+  
+}
+
+.heading_container {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100vw;
+  border: 2px white;
+  
+}
+
+.logo {
+  width: 8rem;
+  height: 2.5rem;
+  padding-left: 0.5rem;
+}
+
+.title {
+  border: 10px black;
+  color: rgb(255, 252, 252);
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin: 0;
+  margin-left: 10rem;  
+}
+
+.subtitle {
+  border: 10px black;
+  color: rgb(255, 252, 252);
+  font-weight: 500;
+  font-size: 1rem;
+}
+
+.rightbuttons{
+  display: flex;
+  justify-content: space-around ;
+  width:15%;
+  height: 20%;
+  margin-left: 2rem;
+  align-items: center;
+
+}
+
+
+.rightbuttons .headerButton {
+  margin-left: 0rem;
+  text-decoration: none;
+  font-size: 1rem;
+  padding:0 -0.5rem;
+  text-decoration: underline;
+  background-color:#1e293b;
+  color:white;
+  border:none;
+  cursor: pointer;
+  border-radius: 0;
+  background: transparent ;
+ }
+  
+
+.rightbuttons .headerButton:hover {
+    background-color:white;
+    background: transparent;
+    color: orange;
+    box-shadow: none  ;
+} 
+
+ */
+
+.output_container {
+  position: relative;
+  width: 100%;
+}
+
+.app {
+  width: 100vw;
+  /* height: 100vh; */
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  /* padding: 10rem; */
+  /* position: relative; */
+  /* top: -40px; */
+  overflow-x: hidden;
+  /* overflow-y: hidden; */
+  z-index: 20;
+  /* border: 10px black; */
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.flex {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  flex-grow: 1;
+  margin-top: -1rem;
+  padding: 1rem;
+}
+
+.button_container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin: auto;
+}
+
+.convertButtonWrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.convert_btn {
+  background: linear-gradient(135deg, #3b82f6 0%, #1d4ad8 100%);
+  color: white;
+  border: none;
+  padding: 1rem 2rem;
+  border-radius: 50px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.3s, box-shadow 0.3s;
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+}
+
+.convert_btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4);
+}
+
+.convert_btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.spinner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #000;
+}
+
+
+.message {
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  height: 5rem;
+}
+
+.message h4 {
+  color: black;
+  background-color: #646cff;
+  padding: 0.5rem 1rem;
+  border: 1px solid red;
+  border-radius: 10px;
+}
+
+.outputLanguageDropdown {
+  height: 40px;
+  font-size: 14px;
+  padding: 0.65rem 1rem;
+  padding-right: 2rem;
+  width: 120px;
+  border-radius: 1rem;
+  border: 1px solid #64748b;
+  color: black;
+  background-color: white;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  outline: none;
+  font-weight: bold;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E ");
+  background-repeat: no-repeat;
+  background-Position: calc(100% - 1.5rem) center;
+  background-size: 1rem;
+  appearance: none;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+}
+
+.uploadButtonLabel:hover {
+  border-color: #646cff;
+  transform: scale(1.05);
+  box-shadow: 0 4px 15px rgba(100, 108, 255, 0.5);
+  transition: all 0.3s ease-in-out;
+}
+
+.uploadButtonLabel,
+.eraseButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 40px;
+  width: 40px;
+  border-Radius: 50%;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+  border: none;
+  background-Color: transparent;
+  box-Shadow: none;
+
+}
+
+.eraseButton:hover {
+  transform: scale(1.1);
+}
+
+.uploadButtonLabel svg *,
+.eraseButton svg * {
+  fill: #1e293b;
+  stroke: #1e293b;
+  transition: fill 0.3s ease, stroke 0.3s ease;
+  width: 24px;
+  height: 24px;
+
+}
+
+.uploadButtonLabel:hover svg *,
+.eraseButton:hover svg * {
+  fill: #0056b3;
+  stroke: #0056b3;
+}
+
+.sparkIcon {
+  height: 2.5rem;
+  margin-right: 1rem;
+  vertical-align: middle;
+}
+
+.copyButton,
+.saveButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 40px;
+  width: 40px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+  border: none;
+  background-color: transparent;
+  box-shadow: none;
+}
+
+.copyButton {
+  margin-left: 1rem;
+}
+
+.copyButton svg *,
+.saveButton svg * {
+  fill: #333;
+  stroke: #333;
+  transition: fill 0.3s ease, stroke 0.3s ease;
+  width: 24px;
+  height: 24px;
+}
+
+.copyButton:hover svg *,
+.saveButton:hover svg * {
+  fill: #0056b3;
+  stroke: #0056b3;
+}
+
+.codeBlock {
+  flex: 1 1 0%;
+  min-width: 300px;
+  max-width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  width: calc(50% - 0.75rem);
+  position: relative;
+}
+
+.codeMirrorContainer {
+  width: 100%;
+  border-radius: 20px;
+  overflow: auto;
+  border: 1.5px solid #64748b;
+
+}
+
+.codeBLock .cm-editor {
+  width: 100% !important;
+  min-height: 35vh;
+  font-size: 16px;
+  border: 1px solid #64748b;
+  /* border-radius: 20px; */
+  color: #333 !important;
+  border-color: #777 !important;
+  overflow: auto;
+}
+
+.codeBlock .cm-line {
+  color: #333 !important;
+}
+
+.codeBlock .cm-gutters {
+  background-color: #f0f0f0 !important;
+  border-right: 1px solid #64748b;
+}
+
+.codeBlock .cm-gutterElement {
+  color: #64748b !important;
+}
+
+.footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  height: 10vh;
+  width: 100vw;
+  background: rgba(255, 255, 255, 0.1);
+  box-shadow: 0 -2px 4px rgba(0, 0, 0, 0.3);
+  z-index: 201;
+  gap: 1rem;
+
+  font-size: 1rem;
+  font-weight: normal;
+  flex-wrap: wrap;
+}
+
+.footerContent {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.footer p {
+  letter-spacing: 0.5px;
+  text-transform: none;
+  margin-bottom: 0;
+}
+
+.footer p a {
+  text-decoration: none;
+  color: inherit;
+  color: orange;
+  text-decoration: underline;
+}
+
+.footer i {
+  font-size: 1rem;
+  vertical-align: middle;
+}
+
+
+.notebookContainer {
+  padding: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background-color: #f8f8f8;
+  font-family: sans-serif;
+  line-height: 1.6;
+  overflow-y: auto;
+  /* Make it scrollable if content overflows */
+  max-height: 64vh;
+  /* Match CodeMirror height */
+}
+
+.cell {
+  margin-bottom: 1.5rem;
+  border: 1px solid #eee;
+  border-radius: 6px;
+  background-color: #fff;
+  padding: 0.5rem;
+}
+
+.markdownCell {
+  white-space: pre-wrap;
+  /* Preserve whitespace and line breaks */
+}
+
+.markdownCell> :first-child {
+  margin-top: 0;
+}
+
+.markdownCell> :last-child {
+  margin-bottom: 0;
+}
+
+.codeCell {
+  background-color: #f0f0f0;
+  padding: 2rem;
+  font-family: monospace;
+  font-size: 0.9rem;
+  white-space: pre-wrap;
+  overflow-x: auto;
+}
+
+.codeCell pre {
+  margin: 0;
+}
+
+.codeCell code {
+  display: block;
+}
+
+
+.output {
+  margin-top: 0.5rem;
+  padding: 0.5rem;
+  border-left: 2px solid #5cb85c;
+  /* Example output indicator */
+  background-color: #f9f9f9;
+  font-size: 0.85rem;
+  white-space: pre-wrap;
+  overflow-x: auto;
+}
+
+.output_stream {
+  color: #333;
+}
+
+.output_result {
+  color: #007bff;
+}
+
+.noContent {
+  padding: 1rem;
+  text-align: center;
+  color: #777;
+}
+
+.modalBackdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1001;
+}
+
+.modalContent {
+  background-color: #ffffff;
+  /* White background for the modal content */
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  width: 90%;
+  /* Make the modal wider */
+  max-width: 400px;
+  /* Limit the maximum width */
+  text-align: center;
+}
+
+.modalContent h3 {
+  margin-top: 0;
+  margin-bottom: 20px;
+  color: #2c3e50;
+  /* Dark gray for heading - more readable */
+  font-size: 1.8rem;
+}
+
+.templateOptions {
+  display: flex;
+  flex-direction: column;
+  /* Change to column layout */
+  align-items: center;
+  /* Center items horizontally */
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.templateButton {
+  padding: 12px 24px;
+  border: 1px solid #3498db;
+  /* Light gray border */
+  border-radius: 6px;
+  background-color: #ffffff;
+  /* Very light gray background */
+  color: #2c3e50;
+  /* Dark gray text */
+  cursor: pointer;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+  /* Smooth transition */
+  font-size: 1rem;
+  text-align: center;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  /* Subtle shadow */
+  width: 100%;
+  /* Make buttons take full width of container */
+  max-width: 300px;
+  /* Limit button width if needed */
+}
+
+.templateButton:hover {
+  background-color: #ffffff;
+  /* White on hover */
+  border-color: #3498db;
+  /* Blue border on hover */
+  box-shadow: 0 3px 7px rgba(0, 0, 0, 0.15);
+  /* Increased shadow on hover */
+  color: #3498db;
+  /* Blue text on hover */
+}
+
+.modalCloseButton {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  background-color: #e74c3c;
+  /* Red - as in your image */
+  color: white;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.modalCloseButton:hover {
+  background-color: #c0392b;
+  /* Darker red on hover */
+  box-shadow: 0 3px 7px rgba(0, 0, 0, 0.15);
+}
+
+.editorparent {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  background: #f0f0f0;
+  border-radius: 24px;
+  padding: 1.5rem;
+  margin: 2rem auto 5rem;
+  width: 90%;
+  max-width: 1440px;
+  height: auto;
+  /* Let content define height */
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+  transform: translateY(0);
+}
+
+.editorsContainer {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: flex-start;
+  background-color: #fff;
+  /* border: 1px solid #060606; */
+  border-radius: 20px;
+  padding: 1.5rem;
+  gap: 20px;
+  width: 90%;
+  height: auto;
+  /* No fixed height */
+  flex-wrap: wrap;
+  /* Allow wrapping on small screens */
+}
+
+.inputBox,
+.outputBox {
+  flex: 1;
+  min-width: 45%;
+  max-width: 48%;
+  /* height: 2px; */
+  /* Fixed for visibility */
+  overflow-y: hidden;
+  padding: 1rem;
+  overflow: auto;
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  background: #fafafa;
+  box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.05);
+}
+
+
+.inputBox,
+.outputBox {
+  flex: 1;
+  width: 50%;
+  height: 320px;
+  padding-bottom: 1rem;
+  overflow-y: auto;
+  overflow-x: auto;
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.1);
+}
+
+.outputBox::-webkit-scrollbar {
+  width: 0px;
+  background: transparent;
+}
+
+.convertButtonWrapper {
+  display: flex;
+  justify-content: center;
+  margin-left: -8.5px;
+  margin-right: -8.5px;
+  margin-top: 25px;
+}
+
+.convert_btn {
+  background-color: #007bff;
+  color: white;
+  padding: 7px 15px;
+  border: none;
+  border-radius: 1rem;
+  cursor: pointer;
+  font-size: 1.5rem;
+  z-index: 10;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.2);
+  transition: box-shadow 0.3s ease-in-out;
+}
+
+.spinner {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.lang_options {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-bottom: 0.1rem;
+  padding-bottom: 0.9rem;
+  justify-content: space-between;
+}
+
+.lang_options_output {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+  justify-content: flex-start;
+  padding-bottom: 0.5rem;
+  padding: 1% 0% 0% 1%;
+}
+
+.buttonGroupLeft {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  /* Space between the buttons */
+  padding: 1% 0% 0% 1%;
+}
+
+.fileNameDisplay {
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 14px;
+  padding: 0rem 1rem;
+  width: auto;
+  border-radius: 1rem;
+  color: black;
+  background-color: white;
+  outline: none;
+  font-weight: bold;
+  text-align: center;
+  /* Center the text inside */
+  overflow: hidden;
+  white-space: nowrap;
+  /* Keep text on one line */
+  text-overflow: ellipsis;
+  /* Show ellipsis for overflow */
+
+}
+
+.cellHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.8rem;
+  /* Space below header */
+  padding-bottom: 0.5rem;
+  border-bottom: 1px dashed #cccccc;
+  /* Subtle dashed separator */
+}
+
+.cellTypeIndicator {
+  font-size: 0.8em;
+  /* Slightly smaller font for indicator */
+  font-weight: bold;
+  color: #007bff;
+  /* Primary blue color for indicator */
+  background-color: #e6f2ff;
+  /* Light background for indicator */
+  padding: 0.2em 0.6em;
+  border-radius: 4px;
+}
+
+.copyCellButton {
+  background-color: #007bff;
+  /* Primary blue button */
+  color: white;
+  border: none;
+  border-radius: 5px;
+  /* Slightly rounded corners */
+  padding: 6px 12px;
+  /* Adjust padding for better look */
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* Center the icon */
+  gap: 5px;
+  /* Space between icon and potential text */
+  font-size: 0.8em;
+  /* Smaller font size for button text/icon */
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.copyCellButton:hover {
+  background-color: #0056b3;
+  /* Darker blue on hover */
+  transform: translateY(-1px);
+  /* Slight lift on hover */
+}
+
+.copyCellButton:active {
+  background-color: #004085;
+  transform: translateY(0);
+}
+
+/* Optional: Slight adjustment for the cell itself to accommodate the header */
+.cell {
+  position: relative;
+  /* Needed if you ever want to absolute position elements within the cell */
+  padding: 1rem;
+  /* Adjust as needed, ensure space for header */
+}
+
+.codeCell pre {
+  margin-top: 0;
+  /* Remove top margin so code starts right after header/button area */
+}
+
+/* For the image output within a cell, if it needs basic styling */
+.output_image {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 0.5rem auto;
+  /* Center images and add some vertical margin */
+  border: 1px solid #ddd;
+  /* Subtle border for images */
+  border-radius: 4px;
+}

@@ -1,0 +1,49 @@
+.hero {
+  text-align: center;
+  padding: 2rem 0 2rem;
+  color: white;
+  /* width: 100vw; */
+  /* background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); */
+  /* border: 2px solid black; */
+}
+
+.hero h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  line-height: 1.2;
+  /* border: 2px solid black; */
+}
+
+.hero p {
+  font-size: 1.25rem;
+  opacity: 0.9;
+  margin-bottom: 2rem;
+  /* max-width: 600px; */
+  width: 50vw;
+  margin: 2rem;
+  /* border: 2px solid black; */
+}
+
+.benefits {
+  display: flex;
+  justify-content: center;
+  gap: 5rem;
+  flex-wrap: wrap;
+  /* border: 2px solid black; */
+}
+
+.benefit {
+  text-align: center;
+}
+
+.benefit-number {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #ffd700;
+}
+
+.benefit-text {
+  font-size: 0.9rem;
+  opacity: 0.9;
+}

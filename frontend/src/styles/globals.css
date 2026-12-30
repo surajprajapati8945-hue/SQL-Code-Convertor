@@ -1,0 +1,74 @@
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  /* color-scheme: light dark; */
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #939597;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-text-size-adjust: 100%;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html, body { /* Added html for consistency */
+  margin: 0;
+  padding: 0;
+  /* width: 100vw;  */
+  /* min-height: 100vh;  */
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  /* flex-direction: column;  */
+  align-items: center; 
+  justify-content: flex-start; 
+  overflow-x: hidden;
+}
+
+/* General button styling */
+button {
+  border-radius: 8px;
+  border: 1px solid #646cff;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 600;
+  font-family: inherit;
+  background-color: #dbdbdb;
+  cursor: pointer;
+  transition: border-color 0.25s, background-color 0.25s;
+  color: black;
+}
+
+button:hover {
+  border-color: #646cff;
+  transform: scale(1.05);
+  box-shadow: 0 4px 15px rgba(100, 108, 255, 0.5);
+  transition: all 0.3s ease-in-out;
+}
+
+button:focus,
+button:focus-visible {
+  border: 2px solid #646cff;
+}
+
+
+::-webkit-scrollbar {
+  width: 4px; 
+  height: 4px; 
+}
+
+::-webkit-scrollbar-track {
+  background: transparent; 
+}
+
+::-webkit-scrollbar-thumb {
+  background:white;
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: white; 
+}
