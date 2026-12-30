@@ -12,4 +12,5 @@ backend/services/__pycache__/
 backend/routers/__pycache__/
 backend/app.log
 frontend/next-env.d.ts
-.env
+*.env
+env/
